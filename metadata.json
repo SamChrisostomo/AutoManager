@@ -1,0 +1,5 @@
+{
+  "name": "Workshop Manager Base",
+  "description": "A structural skeleton for a Workshop Manager application using a layered architecture (Route -> Service -> Repository) simulating a Next.js + Prisma stack.",
+  "requestFramePermissions": []
+}
